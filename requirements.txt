@@ -1,0 +1,23 @@
+# Core image processing
+opencv-python
+Pillow>=9.5.0
+numpy>=1.24.0
+
+# OCR engines
+easyocr>=1.7.0
+
+# NLP and PII detection
+spacy>=3.7.0
+presidio-analyzer>=2.2.0
+presidio-anonymizer>=2.2.0
+
+# Text cleaning
+nltk>=3.8.0
+
+# Utilities
+pyyaml>=6.0
+tqdm>=4.65.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
